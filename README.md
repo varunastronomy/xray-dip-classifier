@@ -1,6 +1,12 @@
-<p align="center"><img src="assets/banner.svg" alt="X-ray Dip Classifier cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="X-ray Dip Classifier · Inspect and annotate dipping intervals in X-ray light curves.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # X-ray Dip Classifier
+
+[X-ray Dip Classifier cover](assets/banner.svg)
 
 [![Quality checks](https://github.com/varunastronomy/xray-dip-classifier/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/xray-dip-classifier/actions/workflows/quality-checks.yml)
 
